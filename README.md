@@ -23,3 +23,10 @@ https://discord.gg/7c38bMcMK5
 - Unlock Camera Angle
 
 ## ESP
+
+## World
+- World Speed
+- Tracked TP
+- Auto Skip Cutscene
+- Auto Skip Dialogue
+- etc
