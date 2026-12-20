@@ -7,18 +7,19 @@ https://discord.gg/7c38bMcMK5
 - Walk Speed
 - Player Speed
 - Infinite Stamina
-- Instant Inspect
+- Instant Inspect / Expose
 - Max Psyche
 - No Clip
 
 ## Combat
 - Godmode
 - Always Crit
-- No Cooldown
+- No Cooldown (Skill / Ultimate Energy)
 - Kill Aura
 - Multi Hit
 - Multi Damage
 - Auto Parry
+- Infinite Reactor Energy
 - Mob Vacuum
 
 ## Visuals
@@ -35,6 +36,7 @@ https://discord.gg/7c38bMcMK5
 - Teleport ESP
 - Puzzle ESP
 - Destructible ESP
+- Chest ESP
 - Other ESP
 - 2D / 3D Box
 - Name
@@ -46,12 +48,26 @@ https://discord.gg/7c38bMcMK5
 
 ## World
 - Tracked TP
+- Chest TP
+- Auto TP and Open
 - World Speed
 - Dumb Enemies
 - Gravity
 - Auto Skip Cutscene
 - Auto Skip Dialogue
 - Auto Loot
+- Auto Puzzle / Minigame
+- Auto Quest
+- Auto Complete Deduction
+
+## Misc
+- Mute in Background
+- Unlock All Characters
+- Unlock All Methods
+- Unlock All Detective Talents
+- Max Character Level
+- Unlock Sig Motive
+- Auto Close Popup
 
 ## Settings
 - Save / Load Config
